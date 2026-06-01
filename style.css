@@ -1,0 +1,558 @@
+ *{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ body{
+    background-color: black;
+ }
+ .navigation{
+    height: 55px;
+    background-color: black;
+    width: 100%;
+    display: flex;
+    position: fixed;
+ }
+ .nav_logo{
+    width: 34px;
+    height: 34px;
+    margin-left: 28px;
+    margin-top: 14px;
+ }
+ .logo{
+    background-image: url(images/spotify\ logo.png);
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+ }
+ .nav_home{
+   background-color: rgb(41, 38, 38);
+   width: 45px;
+   height: 45px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-radius: 50px;
+   margin-left: 34px;
+   margin-top: 8px;
+ }
+ .nav_home i{
+    font-size: 20px;
+    color: #ffff;
+ }
+ .fa-house{
+    background-color: transparent;
+ }
+ .nav_search{
+    display: flex; 
+    /* background-color: blueviolet; */
+    width: 450px;
+    justify-content: space-evenly;
+    margin-left: 20px;
+    height: 45px;
+    margin-top: 10px;
+ }
+ .search_icon i{
+    color: #b9b3b3;
+    font-size: 22px;
+ }
+ .brows_icon i{
+    color: #b9b3b3;
+    font-size: 22px;
+ }
+ .search_icon{
+    padding-top: 11px;
+    background-color: rgb(41, 38, 38);
+    padding-left: 10px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+ }
+ .search_icon:hover{
+    background-color: rgb(68, 67, 67);
+ }
+ .brows_icon{
+    padding-top: 11px;
+    background-color: rgb(41, 38, 38);
+    padding-right: 10px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+ }
+ .brows_icon:hover{
+    background-color: rgb(68, 67, 67);
+ }
+ .search_bar{
+    width: 370px;
+    background-color: rgb(41, 38, 38);
+    border: none;
+    color: #b9b3b3;
+    font-size: 15px;
+    font-weight: bold;
+ }
+ .search_bar:hover{
+    background-color: rgb(68, 67, 67);
+ }
+ .fa-magnifying-glass{
+    background-color: transparent;
+ }
+ .fa-bag-shopping{
+    background-color: transparent;
+ }
+ .keys{
+    display: flex;
+    gap: 10px;
+    margin-left: 170px;
+    margin-top: 18px;
+    width: 245px;
+    /* background-color: aqua; */
+    height: 32px;
+    border-right: 1px solid white ;
+ }
+ .keys a{
+    font-weight: bold;
+    color: #b9b3b3;
+    text-decoration: none;
+    margin-top: 6px;
+    font-size: 16px;
+ }
+ .keys a:hover{
+    color: white;
+ }
+ .install i{
+    color: #b9b3b3;
+ }
+ .install{
+    margin-left: 22px;
+    margin-top: 24px;
+ }
+ .install a{
+    color: #b9b3b3;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+ }
+ .signup a{
+    color: #b9b3b3;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 15px;
+    
+ }
+ .login{
+    background-color: white;
+    width: 100px;
+    height: 50px;
+    border-radius: 30px;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 10px;
+    cursor: pointer;
+ }
+ .signup{
+    margin-top: 8px;
+    margin-left: 35px;
+ }
+ .home{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 73px;
+ }
+ .box1{
+    width: 430px;
+    height: 800px;
+    /* border: 1px solid red; */
+    /* display: flex; */
+    position: fixed;
+    background-color: rgb(17, 16, 16) ;
+    margin-left: -896px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+ }
+ .box2{
+    width: 880px;
+    height: 1400px;
+    /* border: 1px solid red; */
+    margin-left: 444px;
+    background-color: rgb(17, 16, 16) ;
+ }
+ .box3{
+    width: 430px;
+    height: 150px;
+    /* border: 1px solid red; */
+    margin-left: 12px;
+    margin-top: -1038px;
+    position: fixed;
+     background-color: rgb(17, 16, 16) ;
+     border-bottom-left-radius: 10px;
+     border-bottom-right-radius: 10px;
+ }
+ .library{
+    width: 430px;
+    height: 45px;
+    /* background-color: aqua;  */
+    display: flex;
+    background-color:  rgb(17, 16, 16);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: fixed;
+ }
+ .text{
+    background-color: transparent;
+    color: #ffff;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 15px;
+    font-weight: bold;
+ }
+ .create_bttn{
+    background-color:rgb(41, 38, 38) ;
+    width: 95px;
+    height: 35px;
+    margin-top: 13px;
+    margin-left: 203px;
+    color: #ffff;
+    font-weight: bold;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+ }
+ .fa-plus{
+    background-color: transparent;
+    color: #b9b3b3;
+ }
+ .playlist{
+    width: 100%px;
+    height: 140px;
+    margin-top: 65px;
+    background-color: rgb(41, 38, 38);
+    border-radius: 10px;
+ }
+ .text1{
+    color: #ffff;
+    background-color: transparent;
+    width: 200px;
+    height: 30px;
+    margin-top: 22px;
+    margin-left: 30px;
+    font-weight: bold;
+    padding-top: 12px;
+ }
+ .text2{
+    color: #ffff;
+    background-color: transparent;
+    width: 200px;
+    height: 30px;
+    margin-left: 30px;
+    font-size: 14px;
+    font-weight: bold;
+ }
+ .playlist_bttn{
+    background-color: white;
+    width: 115px;
+    height: 40px;
+    border-radius: 30px;
+    color: black;
+    margin-left: 26px;
+    margin-top: 6px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+ }
+ .podcast{
+    margin-top: 18px;
+    height: 140px;
+    width: 100%;
+    background-color: rgb(41, 38, 38);
+    border-radius: 10px;
+    padding-top: 1px;
+ }
+ .text3{
+     color: #ffff;
+    background-color: transparent;
+    width: 258px;
+    height: 30px;
+    margin-top: 15px;
+    margin-left: 30px;
+    font-weight: bold;
+ }
+ .text4{
+    color: #ffff;
+    background-color: transparent;
+    width: 320px;
+    height: 30px;
+    margin-top: 0;
+    margin-left: 30px;
+    font-weight: bold;
+    font-size: 14px;
+ }
+ .podcast_bttn{
+    background-color: white;
+    width: 130px;
+    height: 40px;
+    border-radius: 30px;
+    color: black;
+    margin-left: 26px;
+    margin-top: 6px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+ }
+ .songs{
+    width: 155px;
+    height: 250px;
+    background-color: transparent;
+    margin-top: 20px;
+    border-radius: 10px;
+ }
+ .song_select{
+    width: 155px;
+    border-radius: 10px;
+ }
+ .selection{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: transparent;
+ }
+ .heading{
+    color: #ffff;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 225px;
+    height: 3p8x;
+   background-color: transparent;
+    font-size: 30px;
+    font-weight: bold;
+ }
+ .songs h3{
+   background-color: transparent;
+   font-size: 15px;
+   margin-top: 5px;
+   color: #ffff;
+   margin-left: 1px;
+   line-height: 20px;
+ }
+ .songs h4{
+   background-color: transparent;
+   font-size: 13px;
+   margin-top: 7px;
+   color: #b9b3b3;
+   margin-left: 2px;
+   line-height: 20px;
+ }
+ .songs:hover{
+   background-color: rgb(41, 38, 38);
+ }
+ .artist{
+   border-radius: 100px;
+   background-color: transparent;
+   width: 155px;
+   height: 155px; 
+ }
+ .artist_select{
+   width: 155px;
+    height: 220px;
+    background-color: transparent;
+    margin-top: 20px;
+    border-radius: 10px;
+ }
+ .artist_select h3{
+    background-color: transparent;
+   font-size: 15px;
+   margin-top: 13px;
+   color: #ffff;
+   margin-left: 6px;
+   line-height: 20px;
+ }
+ .artist_select h4{
+   background-color: transparent;
+   font-size: 13px;
+   margin-top: 7px;
+   color: #b9b3b3;
+   margin-left: 6px;
+   line-height: 20px;
+ }
+ .artist_select:hover{
+    background-color: rgb(41, 38, 38);
+ }
+ .heading2{
+    color: #ffff;
+    margin-top: 66px;
+    margin-left: 20px;
+    width: 225px;
+    height: 3p8x;
+   background-color: transparent;
+    font-size: 30px;
+    font-weight: bold;
+ }
+ .line1{
+   background-color: rgb(17, 16, 16);
+   height: 50px;
+   width: 100%;
+   display: flex;
+   gap: 10px;
+ }
+  .line1 p, .line1 a{
+    background-color: transparent;
+    color: #b9b3b3;
+    font-size: 12px;
+    margin-top: 24px;
+    font-weight: bold;
+    margin-left: 20px;
+    text-decoration: none;
+  }
+  .line1 a:hover{
+    color: white;
+    text-decoration: underline;
+  }
+ .line2{
+   background-color: rgb(17, 16, 16);
+   height: 30px;
+   width: 100%;
+   display: flex;
+   gap: 10px;
+ }
+  .line2 p, .line2 a{
+    background-color: transparent;
+    color: #b9b3b3;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 20px;
+    text-decoration: none;
+  }
+  .line2 a:hover{
+    color: white;
+    text-decoration: underline;
+  }
+ .line3{
+    background-color: rgb(17, 16, 16);
+   height: 30px;
+   width: 100%;
+   display: flex;
+   gap: 10px;
+ }
+  .line3 p, .line3 a{
+    background-color: transparent;
+    color: #ffff;
+    font-size: 12px;
+    font-weight:700;
+    margin-left: 20px;
+    text-decoration: none;
+  }
+  .line3 a:hover{
+    text-decoration: underline;
+  }
+ .lang_bttn{
+   color: #ffff;
+   border: 0.5px solid #ffff;
+   background-color: rgb(17, 16, 16);
+   width: 93px;
+   height: 30px;
+   border-radius: 30px;
+   font-weight: bold;
+   margin-left: 30px;
+   cursor: pointer;
+ }
+ .line4{
+   background-color: rgb(17, 16, 16);
+   height: 30px;
+   width: 100%;
+ }
+ .heading3{
+   color: #ffff;
+    margin-top: 66px;
+    margin-left: 20px;
+    width: 500px;
+    height: 3p8x;
+   background-color: transparent;
+    font-size: 30px;
+    font-weight: bold;
+ }
+ .footer{
+   width: 100%;
+   height: 300px;
+   background-color: rgb(17, 16, 16);
+   margin-top: 63px;
+   border-top: 0.5px solid #b9b3b3;
+    display: flex;
+    justify-content: space-evenly;
+    color: #ffff
+ }
+  ul a{
+     margin-top: 10px;
+     text-decoration: none;
+     color: #bebebe;
+     line-height: 35px;
+     font-size: 14px;
+     font-weight: bold;
+  }
+  ul a:hover{
+     color: #ffffff;
+     text-decoration: underline;
+  }
+ ul p{
+   margin-top: 30px;
+   margin-right: 25px;
+   background-color: rgb(17, 16, 16);
+   font-weight: bold;
+ }
+ .block1{
+   background-color: rgb(17, 16, 16);
+ }
+ .insta{
+   width: 50px;
+   height: 50px;
+   background-color: rgb(41, 38, 38);
+   margin-top: 95px;
+   margin-left: 21px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-radius: 50px;
+ }
+ .facebook{
+   width: 50px;
+   height: 50px;
+   background-color: rgb(41, 38, 38);
+   margin-top: 95px;
+   margin-left: 30px;
+   margin-right: 15px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-radius: 50px;
+ }
+  .violet_bar{
+     position: fixed;
+     bottom: 0;
+     left: 0;
+     width: 100%;
+     height: 60px;
+     background: linear-gradient(to right, #8b3cb8 0%,#536dc8 100%);
+     border-radius: 15px;
+     display: flex;
+     /* justify-content: flex-end; */
+     /* align-items: center; */
+     /* z-index: 9999; */
+   }
+   .signup_free{
+     background-color: white;
+     color: black;
+     border: none;
+     border-radius: 30px;
+     font-size: 15px;
+     font-weight: bold;
+     height: 40px;
+     width: 130px;
+    margin-left: 625px;
+    margin-top: 10px;
+     cursor: pointer;
+     
+   }
+   .preview{
+      color: #ffff;
+      line-height: 10px;
+      font-size: 14px;
+      font-weight: bold;
+      margin-top: 15px;
+      margin-left: 20px;
+   }
+   
