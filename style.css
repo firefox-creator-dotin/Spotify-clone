@@ -44,7 +44,6 @@
  }
  .nav_search{
     display: flex; 
-    /* background-color: blueviolet; */
     width: 450px;
     justify-content: space-evenly;
     margin-left: 20px;
@@ -133,8 +132,7 @@
     color: #b9b3b3;
     font-weight: bold;
     text-decoration: none;
-    font-size: 15px;
-    
+    font-size: 15px;  
  }
  .login{
     background-color: white;
@@ -159,8 +157,6 @@
  .box1{
     width: 430px;
     height: 800px;
-    /* border: 1px solid red; */
-    /* display: flex; */
     position: fixed;
     background-color: rgb(17, 16, 16) ;
     margin-left: -896px;
@@ -170,14 +166,12 @@
  .box2{
     width: 880px;
     height: 1400px;
-    /* border: 1px solid red; */
     margin-left: 444px;
     background-color: rgb(17, 16, 16) ;
  }
  .box3{
     width: 430px;
     height: 150px;
-    /* border: 1px solid red; */
     margin-left: 12px;
     margin-top: -1038px;
     position: fixed;
@@ -188,7 +182,6 @@
  .library{
     width: 430px;
     height: 45px;
-    /* background-color: aqua;  */
     display: flex;
     background-color:  rgb(17, 16, 16);
     border-top-left-radius: 20px;
@@ -529,9 +522,6 @@
      background: linear-gradient(to right, #8b3cb8 0%,#536dc8 100%);
      border-radius: 15px;
      display: flex;
-     /* justify-content: flex-end; */
-     /* align-items: center; */
-     /* z-index: 9999; */
    }
    .signup_free{
      background-color: white;
